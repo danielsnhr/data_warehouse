@@ -46,18 +46,6 @@ Designed an end-to-end data warehouse using SQL Server, separating ingestion, tr
 5. [Results & Limitations](05_explore-the-project/05_results_and_limitations.md): Final deliverables, technical tradeoffs, and opportunities for improvement.
 ---
 
-## Results & Key Decisions
-
-The final implementation is intended to deliver:
-
-- A centralized SQL Server warehouse integrating CRM and ERP data.
-- Repeatable batch-loading procedures across Bronze and Silver layers.
-- Standardized customer, product, and sales data.
-- A Gold-layer dimensional model supporting business analytics.
-- SQL-based validation checks and documented data definitions.
-
-**Design tradeoffs:** The pipeline uses full refreshes rather than incremental loading and does not preserve historical changes. These choices simplify the implementation but may require reconsideration as data volume and historical reporting requirements grow
-
 ## License
 
 Licensed under the [MIT License](LICENSE).
