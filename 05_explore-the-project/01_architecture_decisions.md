@@ -58,3 +58,9 @@ Each layer has one job, and no job is duplicated. Cleaning happens only in Silve
 - Gold: `<type>_<entity>` (e.g. `dim_customers`, `fact_sales`)
 - Surrogate keys end in `_key`; engineer-added columns start with `dw_`
 - Stored procedures: `load_<layer>`
+
+<p align="center">
+  <a href="https://github.com/danielsnhr/data_warehouse">
+    <img src="https://img.shields.io/badge/←%20Return%20to%20Menu-181717?style=for-the-badge&logo=github&logoColor=white" alt="Return to Menu">
+  </a>
+</p>
