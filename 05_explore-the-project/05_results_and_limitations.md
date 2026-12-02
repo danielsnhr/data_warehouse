@@ -35,3 +35,9 @@ The warehouse works end to end and is documented. It is a learning-scale project
 - Historical tracking of changing records (SCD Type 2)
 - Scheduled runs and automated test checks
 - An analytics layer on top (exploratory analysis, KPI reporting)
+
+<p align="center">
+  <a href="https://github.com/danielsnhr/data_warehouse">
+    <img src="https://img.shields.io/badge/←%20Return%20to%20Menu-181717?style=for-the-badge&logo=github&logoColor=white" alt="Return to Menu">
+  </a>
+</p>
