@@ -40,3 +40,9 @@ The source data had real problems: duplicates, wrong dates, bad calculations. I 
 | Fact-to-dimension `LEFT JOIN ... WHERE key IS NULL` | Orphan sales with no customer or product |
 
 Scripts: `04_tests/quality_checks_silver.sql` and `04_tests/quality_checks_gold.sql`
+
+<p align="center">
+  <a href="https://github.com/danielsnhr/data_warehouse">
+    <img src="https://img.shields.io/badge/←%20Return%20to%20Menu-181717?style=for-the-badge&logo=github&logoColor=white" alt="Return to Menu">
+  </a>
+</p>
