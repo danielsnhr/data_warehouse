@@ -46,3 +46,9 @@ Run order: `EXEC bronze.load_bronze;` then `EXEC silver.load_silver;`
 | Fix data types | Integer dates (`20130115`) → real `DATE` |
 | Fix invalid data | Future birth dates set to `NULL`; sales recalculated when wrong |
 | Enrich data | Product end date rebuilt using `LEAD()` |
+
+<p align="center">
+  <a href="https://github.com/danielsnhr/data_warehouse">
+    <img src="https://img.shields.io/badge/←%20Return%20to%20Menu-181717?style=for-the-badge&logo=github&logoColor=white" alt="Return to Menu">
+  </a>
+</p>
