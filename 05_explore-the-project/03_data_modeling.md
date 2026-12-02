@@ -74,3 +74,9 @@ Each customer or product can appear in many sales (one-to-many).
 - **Current products only:** historical price rows are filtered out (end date is `NULL`), because the requirement was latest data only.
 - **Fact table keys:** source IDs are replaced by the dimensions' surrogate keys through a lookup join.
 - **Friendly names:** technical column names renamed to business terms (`cst_firstname` → `first_name`).
+
+- <p align="center">
+  <a href="https://github.com/danielsnhr/data_warehouse">
+    <img src="https://img.shields.io/badge/←%20Return%20to%20Menu-181717?style=for-the-badge&logo=github&logoColor=white" alt="Return to Menu">
+  </a>
+</p>
